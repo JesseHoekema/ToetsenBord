@@ -9,6 +9,9 @@
 
 ---
 
+> [!WARNING]
+> **ToetsenBord wordt niet langer onderhouden en is offline gehaald.** De website is niet meer beschikbaar.
+
 Met ToetsenBord kun je super snel al je aankomende toetsen vinden in een overzichtelijk dashboard en je kunt meteen notities, boeken en veel meer aan toevoegen aan een toets om op de beste manier productief te leren! Ook is het helemaal open-source dus dat betekent dat je ook zelf dingen kan toevoegen en dan een pr kunt openen op deze repo, zelf een eigen instance kan hosten en dat je zo alle code en magie kan vinden achter ToetsenBord.
 
 ## Waarom ToetsenBord?
