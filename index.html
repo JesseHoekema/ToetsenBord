@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Toetsenbord is offline gehaald."
+    />
+    <title>Toetsenbord is gestopt</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --background: #ffffff;
+        --foreground: #09090b;
+        --card: #ffffff;
+        --muted: #f4f4f5;
+        --muted-foreground: #71717a;
+        --border: #e4e4e7;
+        --accent: #18181b;
+        --accent-foreground: #fafafa;
+        --ring: #a1a1aa;
+        font-family:
+          ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --background: #09090b;
+          --foreground: #fafafa;
+          --card: #09090b;
+          --muted: #27272a;
+          --muted-foreground: #a1a1aa;
+          --border: #27272a;
+          --accent: #fafafa;
+          --accent-foreground: #18181b;
+          --ring: #52525b;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        display: grid;
+        min-height: 100vh;
+        margin: 0;
+        padding: 1.5rem;
+        place-items: center;
+        background: var(--background);
+        color: var(--foreground);
+      }
+
+      main {
+        width: min(100%, 28rem);
+        padding: 2rem;
+        border: 1px solid var(--border);
+        border-radius: 0.75rem;
+        background: var(--card);
+        box-shadow: 0 1px 2px rgb(0 0 0 / 5%);
+      }
+
+      .status {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin: 0 0 1.5rem;
+        padding: 0.25rem 0.625rem;
+        border: 1px solid var(--border);
+        border-radius: 9999px;
+        background: var(--muted);
+        color: var(--muted-foreground);
+        font-size: 0.75rem;
+        font-weight: 500;
+        line-height: 1rem;
+      }
+
+      .status::before {
+        width: 0.375rem;
+        height: 0.375rem;
+        border-radius: 50%;
+        background: #71717a;
+        content: "";
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(1.75rem, 6vw, 2.25rem);
+        font-weight: 600;
+        letter-spacing: -0.05em;
+        line-height: 1.15;
+      }
+
+      p {
+        margin: 1rem 0 0;
+        color: var(--muted-foreground);
+        font-size: 0.9375rem;
+        line-height: 1.65;
+      }
+
+      a {
+        display: inline-flex;
+        min-height: 2.5rem;
+        align-items: center;
+        justify-content: center;
+        margin-top: 1.5rem;
+        padding: 0 1rem;
+        border-radius: 0.375rem;
+        background: var(--accent);
+        color: var(--accent-foreground);
+        font-size: 0.875rem;
+        font-weight: 500;
+        text-decoration: none;
+        transition: opacity 150ms ease;
+      }
+
+      a:hover {
+        opacity: 0.9;
+      }
+
+      a:focus-visible {
+        outline: 2px solid var(--ring);
+        outline-offset: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="status">Offline</div>
+      <h1>Helaas, Toetsenbord is gestopt</h1>
+      <p>
+        Door te weinig gebruikers en gebrek aan gebruikers hebben we uit
+        voorzorg vanwege securityproblemen Toetsenbord offline gehaald. De code
+        is wel nog steeds vindbaar op de main-branch.
+      </p>
+      <a href="https://github.com/JesseHoekema/ToetsenBord/tree/main">
+        Bekijk de code
+      </a>
+    </main>
+  </body>
+</html>
